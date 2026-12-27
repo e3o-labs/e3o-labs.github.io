@@ -72,204 +72,233 @@
       </div>
     </section>
 
-    <!-- Official Banner -->
-    <section class="banner-section" aria-label="딸깍 딸깍 생태계 흐름 배너">
-      <img
-        class="feature-banner"
-        src="./assets/feature-graphic.svg"
-        alt="딸깍 딸깍 3단계 생태계: 1. 무료 실행 및 스킬 팩토리, 2. 스타와 파생 계보 누적, 3. 브론즈·실버·골드 티어 및 스폰서 수익"
-        width="1024"
-        height="500"
-      />
-    </section>
+    <!-- In-Page Tabs to Keep Each View Clean and Focused -->
+    <div class="page-tabs-wrap">
+      <div class="page-tabs" role="tablist" aria-label="서비스 상세 섹션 선택">
+        <button class="tab-btn" type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" data-tab="overview">
+          ✨ 핵심 소개 · 비교
+        </button>
+        <button class="tab-btn" type="button" role="tab" id="tab-hub" aria-controls="panel-hub" aria-selected="false" data-tab="hub">
+          ⭐ 스킬 허브 · 티어
+        </button>
+        <button class="tab-btn" type="button" role="tab" id="tab-factory" aria-controls="panel-factory" aria-selected="false" data-tab="factory">
+          🏭 스킬 팩토리 · 스폰서
+        </button>
+      </div>
 
-    <!-- Section 1: 3-Second Comparison -->
-    <section class="section" aria-labelledby="compare-title">
-      <div class="section-head">
-        <div>
-          <h2 id="compare-title">ChatGPT·노코드 툴과 무엇이 다른가요?</h2>
-          <p>프롬프트를 매번 고민하거나 복잡한 API 노드를 짜지 않아도, 검증된 전문가의 일하는 방식을 바로 이어 붙여 씁니다.</p>
+      <!-- TAB 1: Overview & Comparison -->
+      <section class="tab-panel" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview">
+        <div class="banner-section" style="margin-top: 0;" aria-label="딸깍 딸깍 생태계 흐름 배너">
+          <img
+            class="feature-banner"
+            src="./assets/feature-graphic.svg"
+            alt="딸깍 딸깍 3단계 생태계: 1. 무료 실행 및 스킬 팩토리, 2. 스타와 파생 계보 누적, 3. 브론즈·실버·골드 티어 및 스폰서 수익"
+            width="1024"
+            height="500"
+          />
         </div>
-      </div>
-      <div class="compare-grid">
-        <article class="compare-card">
-          <h3>일반 AI 채팅 (ChatGPT 등)</h3>
-          <ul>
-            <li>매번 긴 프롬프트를 직접 작성해야 함</li>
-            <li>업종 기준·최신 법령 누락 및 편차 발생</li>
-            <li>여러 전문가 관점을 보려면 복붙 반복</li>
-            <li>결과물을 다시 워드로 옮겨 편집해야 함</li>
-          </ul>
-        </article>
-        <article class="compare-card">
-          <h3>노코드 자동화 (Make · n8n)</h3>
-          <ul>
-            <li>API 키·JSON·분기 노드 설계 진입장벽</li>
-            <li>비개발자 실무자가 바로 쓰기 어려움</li>
-            <li>남이 만든 업무 기준을 쉽게 포크·비교하기 어려움</li>
-            <li>전문가 보상 및 신뢰 평가 생태계 부재</li>
-          </ul>
-        </article>
-        <article class="compare-card compare-card--highlight">
-          <h3>✨ 딸깍 딸깍 (Ttalkkak)</h3>
-          <ul>
-            <li><strong>프롬프트 0줄</strong> — 파일 1개 올리고 버튼만 결합</li>
-            <li><strong>실행 통과율(PASS %) + 스타·파생 계보</strong>로 신뢰 검증</li>
-            <li><strong>Word(.docx)·CSV·MD</strong> 실무 보고서 즉시 다운로드</li>
-            <li><strong>티어·스폰서·의뢰 연결</strong>로 제공자 지속 수익화</li>
-          </ul>
-        </article>
-      </div>
-    </section>
 
-    <!-- Section 2: Skill Market & Fork Tree Preview -->
-    <section class="section" aria-labelledby="market-title">
-      <div class="section-head">
-        <div>
-          <h2 id="market-title">스타(⭐)와 파생 계보(🔀)로 검증되는 스킬 허브</h2>
-          <p>조작 가능한 별점 대신 실제 실행 수, 품질 통과율(Work Spec PASS), 업종별 변형 계보가 투명하게 공개됩니다.</p>
-        </div>
-      </div>
-      <div class="market-grid">
-        <article class="market-card">
-          <div class="market-card-top">
-            <span class="tier-badge tier-gold">🥇 골드 크리에이터 · 14년차 수석PM</span>
-            <span class="domain-tag">공공기획</span>
+        <div class="section" style="margin-top: 32px;">
+          <div class="section-head">
+            <div>
+              <h2>ChatGPT·노코드 툴과 무엇이 다른가요?</h2>
+              <p>프롬프트를 매번 고민하거나 복잡한 API 노드를 짜지 않아도, 검증된 전문가의 일하는 방식을 바로 이어 붙여 씁니다.</p>
+            </div>
           </div>
-          <h3>RFP 핵심 요구사항 추출기</h3>
-          <p>제안요청서 PDF에서 필수 과업·평가 배점·독소 조건을 자동 구조화합니다.</p>
-          <div class="market-metrics">
-            <span>⭐ 스타 누적</span>
-            <span>🔀 파생 14개 업종</span>
-            <span class="metric-pass">✅ 자동품질 PASS 기준</span>
-            <span>🔓 OPEN_FORK</span>
-          </div>
-        </article>
-
-        <article class="market-card">
-          <div class="market-card-top">
-            <span class="tier-badge tier-silver">🥈 실버 크리에이터 · SW원가분석사</span>
-            <span class="domain-tag">SW 원가</span>
-          </div>
-          <h3>SW 기능점수(FP) 공수 산정기</h3>
-          <p>추출된 기능 목록에 가중치를 적용해 적정 공수와 개발 원가를 산출합니다.</p>
-          <div class="market-metrics">
-            <span>⭐ 스타 누적</span>
-            <span>🔀 RFP 스킬과 1클릭 체이닝</span>
-            <span class="metric-pass">✅ 자동품질 PASS 기준</span>
-            <span>🔒 서버 보호 실행</span>
-          </div>
-        </article>
-
-        <article class="market-card">
-          <div class="market-card-top">
-            <span class="tier-badge tier-factory">🏭 스킬 팩토리 공식 · Prompt Bank</span>
-            <span class="domain-tag">라이프/금융</span>
-          </div>
-          <h3>부동산 임대차 계약서 가드</h3>
-          <p>전세·월세 계약서의 누락 특약과 권리관계 위험 조항을 10초 만에 점검합니다.</p>
-          <div class="market-metrics">
-            <span>⭐ 스타 누적</span>
-            <span>🔀 지역·유형별 포크 가능</span>
-            <span class="metric-pass">✅ 자동품질 PASS 기준</span>
-            <span>🔓 무료 실행</span>
-          </div>
-        </article>
-
-        <article class="market-card">
-          <div class="market-card-top">
-            <span class="tier-badge tier-silver">🥈 실버 크리에이터 · 공인노무사</span>
-            <span class="domain-tag">인사·노무</span>
-          </div>
-          <h3>노무·근로계약 리스크 점검관</h3>
-          <p>최신 근로기준법 기준으로 필수 명시 항목과 분쟁 소지 조항을 진단합니다.</p>
-          <div class="market-metrics">
-            <span>⭐ 스타 누적</span>
-            <span>📩 1:1 노무사 의뢰 연결</span>
-            <span class="metric-pass">✅ 최신 개정 반영</span>
-            <span>🔓 무료 실행</span>
-          </div>
-        </article>
-      </div>
-
-      <!-- Fork Lineage Visual -->
-      <div class="fork-tree" aria-label="스킬 파생 계보 예시">
-        <strong>🔀 파생 계보(Fork Tree)가 곧 신뢰와 영향력입니다</strong> — 원본 스킬이 다양한 업종으로 변형되어 실행될수록 원작자의 영향도(Impact)와 티어에 함께 누적됩니다.
-        <div class="fork-nodes">
-          <span class="fork-node fork-node--root">원본: RFP 요구사항 추출기</span>
-          <span aria-hidden="true">➔</span>
-          <span class="fork-node">🔀 IT SI 입찰용</span>
-          <span class="fork-node">🔀 제조·설비 발주용</span>
-          <span class="fork-node">🔀 스타트업 R&amp;D 과제용</span>
-          <span class="fork-node">🔀 + 레드팀 사업계획 공격 결합</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Section 3: YouTube-Style Creator Tiers & Sustainable Revenue -->
-    <section class="section" aria-labelledby="tier-title">
-      <div class="section-head">
-        <div>
-          <h2 id="tier-title">복제가 두렵지 않은 이유: 티어(Tier) &amp; 스폰서·리드 수익화</h2>
-          <p>오픈된 스킬이 많이 쓰이고 변형될수록 크리에이터의 등급이 올라가고, 도메인 스폰서 수익 배분과 전문가 의뢰가 열립니다.</p>
-        </div>
-      </div>
-      <div class="tier-grid">
-        <article class="tier-card">
-          <h3>🥉 브론즈</h3>
-          <span class="tier-req">초기 실행 · ⭐ 스타 달성</span>
-          <p>공식 크리에이터 배지 부여 및 실행 대기·결과 화면 <strong>도메인 스폰서·광고 수익 배분</strong>이 시작됩니다.</p>
-        </article>
-        <article class="tier-card">
-          <h3>🥈 실버</h3>
-          <span class="tier-req">누적 실행 · 파생 계보 확산</span>
-          <p>허브 추천 노출과 함께 스킬 결과 하단에 <strong>전문가 1:1 자문·외주 의뢰(리드) 버튼</strong>이 활성화됩니다.</p>
-        </article>
-        <article class="tier-card">
-          <h3>🥇 골드</h3>
-          <span class="tier-req">영향도(Impact) 최상위권</span>
-          <p>프리미엄 스폰서 수익 배분율 적용 및 <strong>기업 B2B 공식 자문 파트너</strong>로 등재됩니다.</p>
-        </article>
-        <article class="tier-card">
-          <h3>💎 마스터</h3>
-          <span class="tier-req">도메인 표준 레퍼런스 인증</span>
-          <p>해당 분야 공식 표준 스킬로 지정되며, 보호형 스킬(<code>PROTECTED_SNAP</code>) 서버 전용 실행 수익을 함께 얻습니다.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- Section 4: Skill Factory & Sponsor CTA -->
-    <section class="section" aria-labelledby="factory-title">
-      <div class="factory-box">
-        <div style="font-size: 0.8rem; font-weight: 700; color: #c7d2fe; letter-spacing: 0.04em;">TTALKKAK SKILL FACTORY · SPONSORSHIP</div>
-        <h2 id="factory-title">원하는 업무 스킬이 없나요? ‘스킬 팩토리’가 만들어 드립니다.</h2>
-        <p>사용자의 실무 요구사항을 접수받아 자체 스킬 팩토리가 검증된 공식 스킬을 신속히 제작·공개합니다. 고관여 실무자가 모이는 도메인별 브랜드 스폰서십도 함께 운영합니다.</p>
-        <div class="factory-steps">
-          <div class="factory-step">
-            <strong>1. 스킬 제작 요청</strong>
-            <span>반복되는 검토·산정·문서 업무의 요구사항과 샘플 양식을 등록합니다.</span>
-          </div>
-          <div class="factory-step">
-            <strong>2. 팩토리 주조 &amp; 검증</strong>
-            <span>자체 제작 팀과 딸깍 포지가 Work Spec 기준을 통과한 공식 스킬로 발행합니다.</span>
-          </div>
-          <div class="factory-step">
-            <strong>3. 도메인 스폰서 연결</strong>
-            <span>법률·세무·보증·클라우드 등 해당 업무에 딱 맞는 스폰서와 함께 무료 생태계를 운영합니다.</span>
+          <div class="compare-grid">
+            <article class="compare-card">
+              <h3>일반 AI 채팅 (ChatGPT 등)</h3>
+              <ul>
+                <li>매번 긴 프롬프트를 직접 작성해야 함</li>
+                <li>업종 기준·최신 법령 누락 및 편차 발생</li>
+                <li>여러 전문가 관점을 보려면 복붙 반복</li>
+                <li>결과물을 다시 워드로 옮겨 편집해야 함</li>
+              </ul>
+            </article>
+            <article class="compare-card">
+              <h3>노코드 자동화 (Make · n8n)</h3>
+              <ul>
+                <li>API 키·JSON·분기 노드 설계 진입장벽</li>
+                <li>비개발자 실무자가 바로 쓰기 어려움</li>
+                <li>남이 만든 업무 기준을 쉽게 포크·비교하기 어려움</li>
+                <li>전문가 보상 및 신뢰 평가 생태계 부재</li>
+              </ul>
+            </article>
+            <article class="compare-card compare-card--highlight">
+              <h3>✨ 딸깍 딸깍 (Ttalkkak)</h3>
+              <ul>
+                <li><strong>프롬프트 0줄</strong> — 파일 1개 올리고 버튼만 결합</li>
+                <li><strong>실행 통과율(PASS %) + 스타·파생 계보</strong>로 신뢰 검증</li>
+                <li><strong>Word(.docx)·CSV·MD</strong> 실무 보고서 즉시 다운로드</li>
+                <li><strong>티어·스폰서·의뢰 연결</strong>로 제공자 지속 수익화</li>
+              </ul>
+            </article>
           </div>
         </div>
-        <div class="cta-row">
-          <a class="btn btn-white" href="mailto:redsunjin@gmail.com?subject=%5B%EB%94%B8%EA%B9%8D%20%EC%8A%A4%ED%82%AC%20%ED%8C%A9%ED%86%A0%EB%A6%AC%5D%20%EC%8A%A4%ED%82%AC%20%EC%A0%9C%EC%9E%91%20%EC%9A%94%EC%B2%AD">🏭 스킬 제작 요청하기</a>
-          <a class="btn btn-secondary" style="background: rgba(255,255,255,0.14); color: #ffffff; border-color: rgba(255,255,255,0.28);" href="mailto:redsunjin@gmail.com?subject=%5B%EB%94%B8%EA%B9%8D%20%EB%94%B8%EA%B9%8D%5D%20%EB%8F%84%EB%A9%94%EC%9D%B8%20%EC%8A%A4%ED%8F%B0%EC%84%9C%20%EB%AC%B8%EC%9D%98">🤝 도메인 스폰서 · 제휴 문의</a>
-        </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Bottom Navigation CTA -->
-    <section class="section" aria-labelledby="cta-title">
+      <!-- TAB 2: Skill Hub, Fork Tree & Creator Tiers -->
+      <section class="tab-panel" id="panel-hub" role="tabpanel" aria-labelledby="tab-hub" hidden>
+        <div class="section-head">
+          <div>
+            <h2>스타(⭐)와 파생 계보(🔀)로 검증되는 스킬 허브</h2>
+            <p>조작 가능한 별점 대신 실제 실행 수, 품질 통과율(Work Spec PASS), 업종별 변형 계보가 투명하게 공개됩니다.</p>
+          </div>
+        </div>
+        <div class="market-grid">
+          <article class="market-card">
+            <div class="market-card-top">
+              <span class="tier-badge tier-gold">🥇 골드 크리에이터 · 14년차 수석PM</span>
+              <span class="domain-tag">공공기획</span>
+            </div>
+            <h3>RFP 핵심 요구사항 추출기</h3>
+            <p>제안요청서 PDF에서 필수 과업·평가 배점·독소 조건을 자동 구조화합니다.</p>
+            <div class="market-metrics">
+              <span>⭐ 스타 누적</span>
+              <span>🔀 파생 14개 업종</span>
+              <span class="metric-pass">✅ 자동품질 PASS 기준</span>
+              <span>🔓 OPEN_FORK</span>
+            </div>
+          </article>
+
+          <article class="market-card">
+            <div class="market-card-top">
+              <span class="tier-badge tier-silver">🥈 실버 크리에이터 · SW원가분석사</span>
+              <span class="domain-tag">SW 원가</span>
+            </div>
+            <h3>SW 기능점수(FP) 공수 산정기</h3>
+            <p>추출된 기능 목록에 가중치를 적용해 적정 공수와 개발 원가를 산출합니다.</p>
+            <div class="market-metrics">
+              <span>⭐ 스타 누적</span>
+              <span>🔀 RFP 스킬과 1클릭 체이닝</span>
+              <span class="metric-pass">✅ 자동품질 PASS 기준</span>
+              <span>🔒 서버 보호 실행</span>
+            </div>
+          </article>
+
+          <article class="market-card">
+            <div class="market-card-top">
+              <span class="tier-badge tier-factory">🏭 스킬 팩토리 공식 · Prompt Bank</span>
+              <span class="domain-tag">라이프/금융</span>
+            </div>
+            <h3>부동산 임대차 계약서 가드</h3>
+            <p>전세·월세 계약서의 누락 특약과 권리관계 위험 조항을 10초 만에 점검합니다.</p>
+            <div class="market-metrics">
+              <span>⭐ 스타 누적</span>
+              <span>🔀 지역·유형별 포크 가능</span>
+              <span class="metric-pass">✅ 자동품질 PASS 기준</span>
+              <span>🔓 무료 실행</span>
+            </div>
+          </article>
+
+          <article class="market-card">
+            <div class="market-card-top">
+              <span class="tier-badge tier-silver">🥈 실버 크리에이터 · 공인노무사</span>
+              <span class="domain-tag">인사·노무</span>
+            </div>
+            <h3>노무·근로계약 리스크 점검관</h3>
+            <p>최신 근로기준법 기준으로 필수 명시 항목과 분쟁 소지 조항을 진단합니다.</p>
+            <div class="market-metrics">
+              <span>⭐ 스타 누적</span>
+              <span>📩 1:1 노무사 의뢰 연결</span>
+              <span class="metric-pass">✅ 최신 개정 반영</span>
+              <span>🔓 무료 실행</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="fork-tree" aria-label="스킬 파생 계보 예시">
+          <strong>🔀 파생 계보(Fork Tree)가 곧 신뢰와 영향력입니다</strong> — 원본 스킬이 다양한 업종으로 변형되어 실행될수록 원작자의 영향도(Impact)와 티어에 함께 누적됩니다.
+          <div class="fork-nodes">
+            <span class="fork-node fork-node--root">원본: RFP 요구사항 추출기</span>
+            <span aria-hidden="true">➔</span>
+            <span class="fork-node">🔀 IT SI 입찰용</span>
+            <span class="fork-node">🔀 제조·설비 발주용</span>
+            <span class="fork-node">🔀 스타트업 R&amp;D 과제용</span>
+            <span class="fork-node">🔀 + 레드팀 사업계획 공격 결합</span>
+          </div>
+        </div>
+
+        <div class="section" style="margin-top: 32px;">
+          <div class="section-head">
+            <div>
+              <h2>복제가 두렵지 않은 이유: 4단계 크리에이터 티어</h2>
+              <p>오픈된 스킬이 많이 쓰이고 변형될수록 등급이 올라가고, 스폰서 수익 배분과 전문가 의뢰가 열립니다.</p>
+            </div>
+          </div>
+          <div class="tier-grid">
+            <article class="tier-card">
+              <h3>🥉 브론즈</h3>
+              <span class="tier-req">초기 실행 · ⭐ 스타 달성</span>
+              <p>공식 크리에이터 배지 부여 및 실행 대기·결과 화면 <strong>도메인 스폰서·광고 수익 배분</strong>이 시작됩니다.</p>
+            </article>
+            <article class="tier-card">
+              <h3>🥈 실버</h3>
+              <span class="tier-req">누적 실행 · 파생 계보 확산</span>
+              <p>허브 추천 노출과 함께 스킬 결과 하단에 <strong>전문가 1:1 자문·외주 의뢰(리드) 버튼</strong>이 활성화됩니다.</p>
+            </article>
+            <article class="tier-card">
+              <h3>🥇 골드</h3>
+              <span class="tier-req">영향도(Impact) 최상위권</span>
+              <p>프리미엄 스폰서 수익 배분율 적용 및 <strong>기업 B2B 공식 자문 파트너</strong>로 등재됩니다.</p>
+            </article>
+            <article class="tier-card">
+              <h3>💎 마스터</h3>
+              <span class="tier-req">도메인 표준 레퍼런스 인증</span>
+              <p>해당 분야 공식 표준 스킬로 지정되며, 보호형 스킬(<code>PROTECTED_SNAP</code>) 서버 전용 실행 수익을 함께 얻습니다.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: Skill Factory & Sponsorship -->
+      <section class="tab-panel" id="panel-factory" role="tabpanel" aria-labelledby="tab-factory" hidden>
+        <div class="factory-box">
+          <div style="font-size: 0.8rem; font-weight: 700; color: #c7d2fe; letter-spacing: 0.04em;">TTALKKAK SKILL FACTORY · SPONSORSHIP</div>
+          <h2>원하는 업무 스킬이 없나요? ‘스킬 팩토리’가 만들어 드립니다.</h2>
+          <p>사용자의 실무 요구사항을 접수받아 자체 스킬 팩토리가 검증된 공식 스킬을 신속히 제작·공개합니다. 고관여 실무자가 모이는 도메인별 브랜드 스폰서십도 함께 운영합니다.</p>
+          <div class="factory-steps">
+            <div class="factory-step">
+              <strong>1. 스킬 제작 요청</strong>
+              <span>반복되는 검토·산정·문서 업무의 요구사항과 샘플 양식을 등록합니다.</span>
+            </div>
+            <div class="factory-step">
+              <strong>2. 팩토리 주조 &amp; 검증</strong>
+              <span>자체 제작 팀과 딸깍 포지가 Work Spec 기준을 통과한 공식 스킬로 발행합니다.</span>
+            </div>
+            <div class="factory-step">
+              <strong>3. 도메인 스폰서 연결</strong>
+              <span>법률·세무·보증·클라우드 등 해당 업무에 딱 맞는 스폰서와 함께 무료 생태계를 운영합니다.</span>
+            </div>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-white" href="mailto:redsunjin@gmail.com?subject=%5B%EB%94%B8%EA%B9%8D%20%EC%8A%A4%ED%82%AC%20%ED%8C%A9%ED%86%A0%EB%A6%AC%5D%20%EC%8A%A4%ED%82%AC%20%EC%A0%9C%EC%9E%91%20%EC%9A%94%EC%B2%AD">🏭 스킬 제작 요청하기</a>
+            <a class="btn btn-secondary" style="background: rgba(255,255,255,0.14); color: #ffffff; border-color: rgba(255,255,255,0.28);" href="mailto:redsunjin@gmail.com?subject=%5B%EB%94%B8%EA%B9%8D%20%EB%94%B8%EA%B9%8D%5D%20%EB%8F%84%EB%A9%94%EC%9D%B8%20%EC%8A%A4%ED%8F%B0%EC%84%9C%20%EB%AC%B8%EC%9D%98">🤝 도메인 스폰서 · 제휴 문의</a>
+          </div>
+        </div>
+
+        <div class="section" style="margin-top: 24px;">
+          <div class="grid-2">
+            <article class="feature-card">
+              <div class="feature-card-icon" aria-hidden="true">🎯</div>
+              <h3>초고관여 도메인 스폰서십</h3>
+              <p>부동산 계약서 검토·정부지원금 매칭·노무 진단 등 실제 의사결정 직전의 실무자에게 비침해 문맥형 스폰서를 연결합니다.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-card-icon" aria-hidden="true">🏢</div>
+              <h3>B2B 사내 전용 팩토리 구축</h3>
+              <p>기업 내부 규정·양식·체크리스트를 외부 유출 없는 프라이빗 스킬(또는 로컬 Ollama 단말기)로 맞춤 제작해 드립니다.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Compact Bottom CTA -->
+    <section class="section" style="margin-top: 32px;" aria-labelledby="cta-title">
       <div class="card">
-        <h2 id="cta-title" style="margin: 0 0 8px; font-size: 1.25rem;">3단계 동작 방식과 보안 원칙을 확인해 보세요</h2>
-        <p style="margin: 0; color: #4e5968; font-size: 0.94rem;">
+        <h2 id="cta-title" style="margin: 0 0 8px; font-size: 1.2rem;">3단계 동작 방식과 보안 원칙을 확인해 보세요</h2>
+        <p style="margin: 0; color: #4e5968; font-size: 0.93rem;">
           문서 업로드부터 마그네틱 스냅 결합, 로컬 AI(Ollama) 오프라인 실행까지 1분 안에 살펴볼 수 있습니다.
         </p>
         <div class="cta-row">
@@ -291,5 +320,36 @@
       <a href="mailto:redsunjin@gmail.com">문의하기</a>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.tab-btn');
+      var panels = document.querySelectorAll('.tab-panel');
+
+      function activate(key, updateHash) {
+        tabs.forEach(function (btn) {
+          var active = btn.getAttribute('data-tab') === key;
+          btn.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        panels.forEach(function (panel) {
+          panel.hidden = panel.id !== 'panel-' + key;
+        });
+        if (updateHash && history.replaceState) {
+          history.replaceState(null, '', '#' + key);
+        }
+      }
+
+      tabs.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activate(btn.getAttribute('data-tab'), true);
+        });
+      });
+
+      var initial = (location.hash || '').replace('#', '');
+      if (initial === 'overview' || initial === 'hub' || initial === 'factory') {
+        activate(initial, false);
+      }
+    })();
+  </script>
 </body>
 </html>
