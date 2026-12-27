@@ -387,6 +387,258 @@ summary:focus-visible {
   white-space: nowrap;
 }
 
+/* Comparison Table */
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.compare-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+}
+
+.compare-card--highlight {
+  background: linear-gradient(180deg, #eef2ff 0%, #ffffff 60%);
+  border: 1.5px solid rgba(79, 70, 229, 0.35);
+  box-shadow: var(--shadow-hover);
+}
+
+.compare-card h3 {
+  margin: 0 0 10px;
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.compare-card ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+}
+
+.compare-card li {
+  margin-bottom: 6px;
+}
+
+/* Market Skill Cards with Star / Fork / Tier */
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.market-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.market-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tier-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.tier-gold {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.tier-silver {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.tier-factory {
+  background: #eef2ff;
+  color: #4f46e5;
+}
+
+.market-card h3 {
+  margin: 0;
+  font-size: 1.03rem;
+  font-weight: 800;
+}
+
+.market-card p {
+  margin: 0;
+  font-size: 0.87rem;
+  color: var(--ink-secondary);
+}
+
+.market-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  font-size: 0.79rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.metric-pass {
+  color: var(--accent-emerald);
+  font-weight: 700;
+}
+
+.fork-tree {
+  margin-top: 14px;
+  padding: 18px 20px;
+  border-radius: var(--radius-md);
+  background: #f8fafd;
+  border: 1px solid var(--border);
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+}
+
+.fork-nodes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.fork-node {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.fork-node--root {
+  background: var(--brand);
+  color: #ffffff;
+  border-color: transparent;
+}
+
+/* Tier Grid */
+.tier-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.tier-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  box-shadow: var(--shadow-card);
+}
+
+.tier-card h3 {
+  margin: 0 0 6px;
+  font-size: 0.98rem;
+  font-weight: 800;
+}
+
+.tier-card .tier-req {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--brand);
+  margin-bottom: 8px;
+  display: block;
+}
+
+.tier-card p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--ink-secondary);
+}
+
+/* Factory Highlight Box */
+.factory-box {
+  background: linear-gradient(135deg, #1e1b4b 0%, #312e81 55%, #1d4ed8 100%);
+  color: #ffffff;
+  border-radius: 24px;
+  padding: 32px 30px;
+  box-shadow: 0 18px 36px -14px rgba(30, 27, 75, 0.45);
+}
+
+.factory-box h2 {
+  margin: 8px 0 10px;
+  font-size: 1.45rem;
+  font-weight: 800;
+}
+
+.factory-box p {
+  margin: 0;
+  color: #e0e7ff;
+  font-size: 0.95rem;
+}
+
+.factory-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.factory-step {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+
+.factory-step strong {
+  display: block;
+  font-size: 0.92rem;
+  margin-bottom: 4px;
+}
+
+.factory-step span {
+  font-size: 0.82rem;
+  color: #dbeafe;
+}
+
+.btn-white {
+  background: #ffffff;
+  color: #1e1b4b;
+}
+
+.btn-white:hover {
+  background: #f1f5f9;
+}
+
+@media (max-width: 820px) {
+  .compare-grid,
+  .market-grid,
+  .tier-grid,
+  .factory-steps {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* CTA Bar */
 .cta-row {
   display: flex;
