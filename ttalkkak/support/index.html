@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>고객지원 · FAQ — 딸깍 딸깍 (Ttalkkak-Ttalkkak) | e3o-labs</title>
+  <meta name="description" content="딸깍 딸깍 서비스 문의, 자주 묻는 질문(FAQ), 로컬 AI 연결 및 데이터 보관·삭제 안내." />
+  <link rel="icon" type="image/png" href="../assets/icon.png" />
+  <link rel="stylesheet" href="../assets/navigation.css" />
+  <link rel="stylesheet" href="../assets/theme.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="주 내비게이션">
+      <a class="nav-back" href="../../">← e3o-labs</a>
+      <ul class="nav-links">
+        <li><a href="../">서비스 소개</a></li>
+        <li><a href="../play/">사용 가이드</a></li>
+        <li><a href="./" aria-current="page">고객지원</a></li>
+        <li><a href="../privacy/">개인정보처리방침</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="hero" aria-labelledby="support-title">
+      <div class="kicker">Support &amp; FAQ · 고객지원</div>
+      <h1 id="support-title" style="margin-bottom: 10px;">무엇을 도와드릴까요?</h1>
+      <p class="hero-sub-ko">서비스 이용, 데스크톱 앱 설치, 로컬 AI 연결, 도메인 전문가 입점 및 기업 도입 문의를 지원합니다.</p>
+      <p class="hero-sub-en">Need help with Ttalkkak web launcher, desktop app, local LLM setup, or account data? Reach out anytime.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mailto:redsunjin@gmail.com?subject=%5B%EB%94%B8%EA%B9%8D%20%EB%94%B8%EA%B9%8D%5D%20%EB%AC%B8%EC%9D%98">✉️ 이메일로 문의하기 (redsunjin@gmail.com)</a>
+        <a class="btn btn-secondary" href="../privacy/">개인정보처리방침 보기</a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq-title">
+      <div class="section-head">
+        <div>
+          <h2 id="faq-title">자주 묻는 질문 (FAQ)</h2>
+          <p>가장 많이 문의하시는 실행 환경, 보안, 계정 및 데이터 관리 기준입니다.</p>
+        </div>
+      </div>
+
+      <details class="accordion" open>
+        <summary>Q1. 웹 서비스와 PC 데스크톱 앱의 차이는 무엇인가요?</summary>
+        <div class="accordion-body">
+          <strong>웹 서비스</strong>는 별도 설치 없이 브라우저에서 5대 소셜 로그인(카카오·네이버·구글·애플·토스)으로 즉시 접속해 클라우드 AI 엔진과 스킬 마켓을 이용할 수 있습니다.
+          <strong>PC 데스크톱 앱(Windows · macOS, Tauri v2)</strong>은 개인 PC에 설치해 로컬 AI(Ollama / LM Studio)로 인터넷 없이도 <code>OPEN_FORK</code> 스킬을 오프라인 실행할 수 있는 경량 단말기입니다.
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>Q2. 로컬 AI(Ollama) 오프라인 실행은 어떻게 동작하며 안전한가요?</summary>
+        <div class="accordion-body">
+          로컬 LLM 커넥터는 보안 가드 정책에 따라 <strong>루프백 주소(<code>localhost</code>, <code>127.0.0.1</code>, <code>[::1]</code>)만 허용</strong>하여 외부 임의 서버로의 데이터 유출(SSRF)을 차단합니다.
+          또한 실행 전 민감정보 사전 마스킹을 적용하며, 전문가 원본 노하우 보호를 위해 <code>OPEN_FORK</code> 라이선스 스킬에 한해 로컬 직접 실행을 지원합니다.
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>Q3. 별도 아이디·비밀번호 회원가입이 필요한가요?</summary>
+        <div class="accordion-body">
+          아니요. 딸깍 딸깍은 비밀번호 유출 위험을 줄이기 위해 자체 ID/PW 가입을 받지 않고, <strong>카카오 · 네이버 · 구글 · 애플 · 토스</strong> 5대 소셜 SSO 전용 로그인을 제공합니다.
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>Q4. 내 데이터 보관 및 완전 삭제는 어떻게 하나요?</summary>
+        <div class="accordion-body">
+          <ul style="margin: 0; padding-left: 18px;">
+            <li><strong>데스크톱 로컬 모드</strong>: PC 로컬 저장소에 기록된 실행 이력 및 캐시는 앱 내 초기화 또는 앱 삭제 시 기기에서 완전히 삭제됩니다.</li>
+            <li><strong>웹 클라우드 계정</strong>: 계정 탈퇴 및 개인정보·실행 이력 영구 삭제를 원하시면 <a href="mailto:redsunjin@gmail.com">redsunjin@gmail.com</a>으로 가입 소셜 이메일과 함께 요청해 주시면 지체 없이 처리해 드립니다.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>Q5. 도메인 전문가로 내 스킬을 등록하고 로열티를 정산받을 수 있나요?</summary>
+        <div class="accordion-body">
+          네. 정식 오픈 이후 ‘딸깍 포지’에서 자신의 실무 체크리스트와 레퍼런스를 스킬로 주조해 등록할 수 있습니다. 등록된 스킬은 5단계 검증 절차를 거쳐 공개되며, 다른 사용자가 단독 실행하거나 복합 워크플로우에 결합해 실행할 때마다 기여도 그래프에 따라 크레딧 로열티가 적립됩니다.
+        </div>
+      </details>
+    </section>
+
+    <section class="section" aria-labelledby="info-title">
+      <div class="card">
+        <h2 id="info-title" style="margin: 0 0 10px; font-size: 1.15rem;">운영 및 문의 정보</h2>
+        <p style="margin: 0 0 6px; font-size: 0.93rem; color: #4e5968;"><strong>개발·운영 조직</strong>: e3o-labs</p>
+        <p style="margin: 0 0 6px; font-size: 0.93rem; color: #4e5968;"><strong>서비스 / 앱 식별자</strong>: 딸깍 딸깍 (Ttalkkak-Ttalkkak) · <code>kr.ttalkkak.desktop</code></p>
+        <p style="margin: 0; font-size: 0.93rem; color: #4e5968;"><strong>고객지원 이메일</strong>: <a href="mailto:redsunjin@gmail.com">redsunjin@gmail.com</a> (영업일 기준 1~3일 내 회신)</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© 2026 e3o-labs · 딸깍 딸깍 (Ttalkkak-Ttalkkak)</div>
+    <div class="footer-links">
+      <a href="../">서비스 소개</a>
+      <a href="../play/">사용 가이드</a>
+      <a href="../privacy/">개인정보처리방침</a>
+      <a href="mailto:redsunjin@gmail.com">문의하기</a>
+    </div>
+  </footer>
+</body>
+</html>

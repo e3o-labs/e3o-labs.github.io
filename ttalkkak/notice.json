@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-27",
+  "notices": [
+    {
+      "id": "ttalkkak-v020-preview",
+      "icon": "✨",
+      "action": "guide",
+      "juniorSafe": true,
+      "expiresAt": "2027-06-30T23:59:59Z",
+      "copy": {
+        "ko": "딸깍 딸깍 v0.2.0 — 웹 런처 및 Windows·macOS 로컬 AI 데스크톱 앱 출시를 준비 중입니다.",
+        "en": "Ttalkkak v0.2.0 — Web Launcher and Windows/macOS Local AI Desktop App are coming soon.",
+        "es": "Ttalkkak v0.2.0 — El lanzador web y la app de escritorio con IA local llegarán pronto.",
+        "fr": "Ttalkkak v0.2.0 — Le lanceur web et l'application bureau IA locale arrivent bientôt.",
+        "ja": "Ttalkkak v0.2.0 — ウェブランチャーおよびローカルAIデスクトップアプリを準備中です。"
+      }
+    }
+  ]
+}

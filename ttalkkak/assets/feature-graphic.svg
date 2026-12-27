@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 500" role="img" aria-label="딸깍 딸깍 — 전문가의 노하우가 스냅처럼 맞물리는 AI 워크플로우 플랫폼">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafd"/>
+      <stop offset="55%" stop-color="#eef2ff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5b4ef0"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#64748b" fill-opacity="0.18"/>
+    </pattern>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1e293b" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="500" rx="28" fill="url(#bgGrad)"/>
+  <rect width="1024" height="500" rx="28" fill="url(#dots)"/>
+
+  <!-- Top Brand Pill -->
+  <g transform="translate(64, 52)">
+    <rect width="232" height="36" rx="18" fill="#ffffff" stroke="#4f46e5" stroke-opacity="0.2"/>
+    <circle cx="20" cy="18" r="5" fill="#4f46e5"/>
+    <text x="34" y="23" font-family="Pretendard, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#4f46e5">e3o-labs · TTALKKAK v0.2</text>
+  </g>
+
+  <!-- Main Headline -->
+  <text x="64" y="148" font-family="Pretendard, -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="800" fill="#191f28" letter-spacing="-1">
+    전문가의 노하우가
+  </text>
+  <text x="64" y="204" font-family="Pretendard, -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="800" fill="#4f46e5" letter-spacing="-1">
+    스냅처럼 맞물리는 곳
+  </text>
+  <text x="64" y="250" font-family="Pretendard, -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="500" fill="#4e5968">
+    프롬프트 작성 없이 검증된 도메인 스킬을 자석처럼 결합하고 원클릭 실행하세요.
+  </text>
+
+  <!-- Flow Cards (3-Step Visual) -->
+  <g transform="translate(64, 294)" filter="url(#cardShadow)">
+    <!-- Step 1 -->
+    <rect x="0" y="0" width="268" height="142" rx="18" fill="#ffffff" stroke="#0f172a" stroke-opacity="0.08"/>
+    <rect x="20" y="20" width="84" height="26" rx="13" fill="#eef2ff"/>
+    <text x="32" y="38" font-family="Pretendard, sans-serif" font-size="12" font-weight="700" fill="#4f46e5">1. 딸깍 포지</text>
+    <text x="20" y="76" font-family="Pretendard, sans-serif" font-size="18" font-weight="800" fill="#191f28">실무 문서 → 스킬 주조</text>
+    <text x="20" y="102" font-family="Pretendard, sans-serif" font-size="13" fill="#6b7684">PDF·DOCX·CSV 파싱 및</text>
+    <text x="20" y="121" font-family="Pretendard, sans-serif" font-size="13" fill="#6b7684">역질문으로 기준 지식 자동화</text>
+
+    <!-- Connector 1 -->
+    <path d="M 278 71 L 308 71" stroke="#4f46e5" stroke-width="3" stroke-dasharray="4 4" stroke-linecap="round"/>
+    <circle cx="293" cy="71" r="11" fill="#4f46e5"/>
+    <text x="288" y="76" font-family="sans-serif" font-size="14" font-weight="700" fill="#ffffff">+</text>
+
+    <!-- Step 2 -->
+    <rect x="316" y="0" width="268" height="142" rx="18" fill="#ffffff" stroke="#0f172a" stroke-opacity="0.08"/>
+    <rect x="336" y="20" width="110" height="26" rx="13" fill="#e0f2fe"/>
+    <text x="348" y="38" font-family="Pretendard, sans-serif" font-size="12" font-weight="700" fill="#0284c7">2. 마그네틱 스냅</text>
+    <text x="336" y="76" font-family="Pretendard, sans-serif" font-size="18" font-weight="800" fill="#191f28">이종 전문가 스킬 결합</text>
+    <text x="336" y="102" font-family="Pretendard, sans-serif" font-size="13" fill="#6b7684">표준 입출력 소켓 호환 검사</text>
+    <text x="336" y="121" font-family="Pretendard, sans-serif" font-size="13" fill="#6b7684">및 어댑터 자동 체이닝</text>
+
+    <!-- Connector 2 -->
+    <path d="M 594 71 L 624 71" stroke="#059669" stroke-width="3" stroke-dasharray="4 4" stroke-linecap="round"/>
+    <circle cx="609" cy="71" r="11" fill="#059669"/>
+    <text x="604" y="75" font-family="sans-serif" font-size="13" font-weight="700" fill="#ffffff">→</text>
+
+    <!-- Step 3 -->
+    <rect x="632" y="0" width="264" height="142" rx="18" fill="url(#brandGrad)"/>
+    <rect x="652" y="20" width="118" height="26" rx="13" fill="#ffffff" fill-opacity="0.2"/>
+    <text x="664" y="38" font-family="Pretendard, sans-serif" font-size="12" font-weight="700" fill="#ffffff">3. 원클릭 런처</text>
+    <text x="652" y="76" font-family="Pretendard, sans-serif" font-size="18" font-weight="800" fill="#ffffff">제로 프롬프트 실행</text>
+    <text x="652" y="102" font-family="Pretendard, sans-serif" font-size="13" fill="#e0e7ff">Work Spec 자동 품질 판정 &amp;</text>
+    <text x="652" y="121" font-family="Pretendard, sans-serif" font-size="13" fill="#e0e7ff">로컬 LLM · DOCX 즉시 내보내기</text>
+  </g>
+
+  <!-- Right Spark Emblem -->
+  <g transform="translate(808, 66)">
+    <rect width="152" height="152" rx="36" fill="url(#brandGrad)" filter="url(#cardShadow)"/>
+    <!-- Stylized Spark Icon -->
+    <path d="M76 34 L85 65 L116 74 L85 83 L76 114 L67 83 L36 74 L67 65 Z" fill="#ffffff"/>
+    <circle cx="114" cy="42" r="7" fill="#facc15"/>
+    <circle cx="40" cy="112" r="5" fill="#93c5fd"/>
+  </g>
+</svg>
