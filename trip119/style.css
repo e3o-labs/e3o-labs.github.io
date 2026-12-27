@@ -506,14 +506,19 @@ footer a:focus-visible {
   text-align: center;
 }
 
-.app-download { position: absolute; top: 32px; right: 32px; z-index: 3; display: grid; justify-items: center; gap: 10px; text-decoration: none; }
-.app-download .app-icon { position: static; display: block; width: 80px; height: 80px; border-radius: 18px; box-shadow: 0 8px 24px rgba(13,59,49,.12); }
-.download-label { text-decoration: none; display: inline-flex; align-items: center; gap: 5px; padding: 7px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--background); color: var(--ink); font-size: 12px; font-weight: 700; line-height: 1.4; white-space: nowrap; }
-.platform-links { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; }
-.app-download { max-width: calc(100% - 32px); }
-.android-status { background: var(--coral-soft); color: #943824; border-color: #edc5b6; }
-.download-label:hover { background: var(--mist); color: var(--ink); }
-.download-label:focus-visible, #android-trial :focus-visible {
+.hero-art { grid-template-rows: auto 1fr; align-content: start; }
+.hero-art .journey-art { width: 100%; max-width: 510px; transform: none; }
+.app-download { display: grid; justify-items: center; gap: 16px; width: 100%; padding: 32px 8px 0; z-index: 3; }
+.app-download .app-icon { position: static; width: 72px; height: 72px; border-radius: 17px; box-shadow: 0 8px 24px rgba(13,59,49,.12); }
+.platform-links { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); width: min(100%,324px); gap: clamp(8px,2vw,16px); }
+.store { display: grid; grid-template-rows: auto 36px; text-align: center; align-items: center; font-size: 12px; font-weight: 650; }
+.store-badge { display: flex; width: 100%; aspect-ratio: 129.7/40; text-decoration: none; border-radius: 7px; }
+.store-badge img { width: 100%; height: auto; }
+.play-status { align-items: center; justify-content: center; gap: 7px; background: #111; color: white; border: 1px solid #aaa; font: 500 clamp(14px,4.5vw,17px)/1.1 Arial,sans-serif; letter-spacing: -.4px; text-align: left; }
+.play-status small { display: block; font: 600 10px/1.2 system-ui,sans-serif; margin-bottom: 1px; }
+.trial-shortcut { color: var(--forest); text-underline-offset: 3px; padding: 7px 0; }
+.store-badge:hover { opacity: .88; }
+.platform-links a:focus-visible, #android-trial :focus-visible {
   outline: 3px solid var(--coral);
   outline-offset: 3px;
 }
@@ -526,11 +531,7 @@ footer a:focus-visible {
 #android-trial li + li { margin-top: 6px; }
 #android-trial code { display: block; word-break: break-all; }
 @media (max-width: 820px) {
-  .app-download { top: 24px; right: 0; left: 0; margin: auto; gap: 8px; }
-  .app-download .app-icon { width: 64px; height: 64px; border-radius: 14px; }
-  .download-label { padding: 7px 9px; }
-}
-@media (max-width: 360px) {
-  .app-download { max-width: calc(100% - 12px); }
-  .download-label { font-size: 11px; padding-inline: 6px; }
+  .app-download { padding-top: 24px; gap: 12px; }
+  .app-download .app-icon { width: 60px; height: 60px; border-radius: 14px; }
+  .hero-art .journey-art { max-width: 370px; }
 }
