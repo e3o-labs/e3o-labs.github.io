@@ -23,17 +23,17 @@
   <g transform="translate(60, 48)">
     <rect width="290" height="36" rx="18" fill="#ffffff" stroke="#4f46e5" stroke-opacity="0.22"/>
     <circle cx="20" cy="18" r="5" fill="#4f46e5"/>
-    <text x="34" y="23" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#4f46e5">실무 AI 스킬의 GitHub × YouTube</text>
+    <text x="34" y="23" font-family="Pretendard, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#4f46e5">e3o-labs · 도메인 실무 AI 스킬 허브</text>
   </g>
 
   <text x="60" y="142" font-family="Pretendard, -apple-system, sans-serif" font-size="42" font-weight="800" fill="#191f28" letter-spacing="-1">
-    프롬프트 대신 전문가 스킬을 딸깍,
+    전문가의 일하는 방식을 AI 스킬로,
   </text>
   <text x="60" y="196" font-family="Pretendard, -apple-system, sans-serif" font-size="42" font-weight="800" fill="#4f46e5" letter-spacing="-1">
-    쓰일수록 티어와 수익이 쌓입니다
+    딸깍 이어 붙여 실행하는 곳
   </text>
   <text x="60" y="242" font-family="Pretendard, -apple-system, sans-serif" font-size="18.5" font-weight="500" fill="#4e5968">
-    문서 하나로 검증된 스킬을 이어 붙여 실행하고 · 스타(★)와 파생(Fork) 영향력으로 스폰서·의뢰 수익을 나누세요.
+    실무자는 검증된 스킬을 간편하게 조합해 쓰고 · 기여자는 사용과 파생(Fork) 이력으로 신뢰와 보상을 쌓아갑니다.
   </text>
 
   <!-- 3 Flywheel Cards -->
